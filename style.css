@@ -44,8 +44,17 @@ h3 {
     color: #007bff;
 }
 
-img {
+mapa {
     max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border-radius: 1rem;
+    border: 1px solid #0056b3;
+}
+
+mapa {
+    max-width: 200px;
     height: auto;
     display: block;
     margin: 15px 0;
