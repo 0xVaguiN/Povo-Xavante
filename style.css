@@ -44,7 +44,7 @@ h3 {
     color: #007bff;
 }
 
-mapa {
+img.mapa {
     max-width: 100%;
     height: auto;
     display: block;
@@ -53,11 +53,10 @@ mapa {
     border: 1px solid #0056b3;
 }
 
-mapa {
-    max-width: 200px;
-    height: auto;
-    display: block;
-    margin: 15px 0;
+img.fotos {
+    max-width: 420px;
+    height: 260px;
+    margin: 10px 20px;
     border-radius: 1rem;
     border: 1px solid #0056b3;
 }
